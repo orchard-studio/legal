@@ -7,7 +7,7 @@ title: Privacy Policy - SpeakLoop
 
 **SpeakLoop**
 
-**Last updated / 最終更新: November 21, 2026**
+**Last updated / 最終更新: November 22, 2026**
 
 ---
 
@@ -35,11 +35,11 @@ When you explicitly request AI coaching or AI topic generation, the App sends yo
 - OpenAI API (`api.openai.com`)
 - Anthropic Claude API (`api.anthropic.com`)
 
-Before the first external transmission, the App asks for your explicit consent. Please review the privacy policy and data usage terms of the AI provider you choose to use.
+Before the first external transmission to each provider combination, the App asks for your explicit consent. You can revoke your consent at any time in **Settings → "外部送信の同意をリセット（取り消す）"**. Please review the privacy policy and data usage terms of the AI provider you choose to use.
 
 When using Anthropic Claude:
 - If you have also configured an OpenAI API key in the App, your voice recording is sent to OpenAI's audio transcription endpoint (`api.openai.com`) for transcription before the resulting text is sent to Anthropic Claude (`api.anthropic.com`).
-- Otherwise, the App uses Apple's Speech framework (`SFSpeechRecognizer`) to transcribe your recording; depending on device and OS settings, Apple may process the audio on-device or on Apple's servers under Apple's privacy terms.
+- Otherwise, the App uses Apple's Speech framework (`SFSpeechRecognizer`) to transcribe your recording; the App uses on-device recognition whenever supported by your device, and otherwise Apple may process the audio on Apple's servers under Apple's privacy terms.
 
 ### No Tracking or Advertising
 
@@ -52,8 +52,9 @@ When using Anthropic Claude:
 You can delete your data at any time by:
 - Deleting individual logs or phrases inside the App
 - Clearing audio caches in Settings while keeping text logs
-- Deleting saved API keys in Settings
-- Uninstalling the App from your device
+- Deleting saved API keys immediately in Settings
+- Revoking external transmission consent in Settings
+- Uninstalling the App from your device (all local recordings, logs, and settings are removed immediately, and any residual iOS Keychain items from the App are automatically cleared on a fresh reinstall)
 
 ### Children's Privacy
 
@@ -94,11 +95,11 @@ SpeakLoop（以下「本アプリ」）は Orchard Studio が開発していま�
 - OpenAI API (`api.openai.com`)
 - Anthropic Claude API (`api.anthropic.com`)
 
-初回送信前には、送信先と内容についての明示的な確認ダイアログを表示します。送信先プロバイダでのデータ取り扱いについては、ご利用になる各プロバイダのプライバシーポリシーおよび利用規約をご確認ください。
+各送信先の組み合わせごとに、初回送信前には送信先と内容についての明示的な確認ダイアログを表示します。同意は **設定画面の「外部送信の同意をリセット（取り消す）」** からいつでも撤回できます。送信先プロバイダでのデータ取り扱いについては、ご利用になる各プロバイダのプライバシーポリシーおよび利用規約をご確認ください。
 
 Anthropic Claude をご利用の場合の音声文字起こし経路は以下の通りです：
 - 本アプリに OpenAI API キーも登録されている場合は、音声ファイルを OpenAI API（`api.openai.com`）へ送信して文字起こしを行い、その結果テキストを Anthropic Claude API（`api.anthropic.com`）へ送信します。
-- OpenAI API キーが未登録の場合は、Apple の音声認識フレームワーク（`SFSpeechRecognizer`）を使用して文字起こしを行います（端末・OS の設定により、音声は端末内または Apple のサーバーで Apple のプライバシーポリシーに従って処理される場合があります）。
+- OpenAI API キーが未登録の場合は、Apple の音声認識フレームワーク（`SFSpeechRecognizer`）を使用して文字起こしを行います（端末が対応している場合はオンデバイス処理を優先し、非対応端末では Apple のサーバーで Apple のプライバシーポリシーに従って処理される場合があります）。
 
 ### トラッキング・広告について
 
@@ -111,8 +112,9 @@ Anthropic Claude をご利用の場合の音声文字起こし経路は以下の
 保存されたデータはいつでも以下の方法で削除できます：
 - アプリ内で個別の履歴や表現を削除する
 - 設定画面から録音音声キャッシュのみ一括削除する
-- 設定画面から保存済み API キーを削除する
-- 端末から本アプリをアンインストールする
+- 設定画面から保存済み API キーを即時に削除する
+- 設定画面から外部送信の同意を取り消す
+- 端末から本アプリをアンインストールする（端末内の録音・履歴・設定は即時に削除され、iOS Keychain に残るキーも新規再インストール時に自動消去されます）
 
 ### お子様のプライバシー
 
